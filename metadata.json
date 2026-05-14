@@ -1,0 +1,10 @@
+{
+  "name": "Adis Grocery",
+  "description": "A premium community hub blending high-tech AI efficiency with local artisan warmth. Freshness found 5 miles away.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
